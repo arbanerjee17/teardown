@@ -52,4 +52,4 @@ assets/          transparent PNG layers per gadget
 Python, OpenCV, MediaPipe, NumPy
 
 ## Author
-Your Name, IIMCIP-TIC
+Aparup, Associate, IIMCIP-TIC
