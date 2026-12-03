@@ -1,6 +1,8 @@
 # teardown
 # Gesture-Controlled Virtual Teardown
 
+<img width="1056" height="839" alt="Screenshot (232)" src="https://github.com/user-attachments/assets/4a34228a-8121-4315-8773-2010d6bf419a" />
+
 Take apart an electronic gadget on screen using only hand gestures and a webcam.
 Pinch and pull your hands apart to explode a phone or an ESP32 dev board into layers,
 grab individual parts, and point at a part to see what it does.
